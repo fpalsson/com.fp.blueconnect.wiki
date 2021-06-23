@@ -6,6 +6,7 @@
 * Adding flow triggers for "pH goes below recommended level". Of cause the same for "... goes above...". And also the same for ORP and conductivity and salinity.
 * The above probably calls for a "pH back within recommended levels"-trigger. And the same for ORP and conductivity and salinity.
 * Translate to other languages.
+* Add sensor to display how the measurement was sent (gateway/sigfox/bluetooth).
 
 # Development/building
 * Make sure debugging works.
