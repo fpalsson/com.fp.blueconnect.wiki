@@ -2,6 +2,7 @@
 * Add error handling in relevant places.
 
 # Functions
+* Store password encrypted.
 * Add tags/tokens for recommended levels (or possibly sensor values without a UI-component).
 * Adding flow triggers for "pH goes below recommended level". Of cause the same for "... goes above...". And also the same for ORP and conductivity and salinity.
 * The above probably calls for a "pH back within recommended levels"-trigger. And the same for ORP and conductivity and salinity.
